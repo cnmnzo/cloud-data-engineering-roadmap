@@ -44,5 +44,5 @@ The curriculum focuses on modern lakehouse architectures using **Microsoft Fabri
 ---
 
 ## 📬 Contact & Connect
-* **LinkedIn:** [Your LinkedIn Profile URL]
+* **LinkedIn:** [https://www.linkedin.com/in/christian-jay-nemenzo-1539a221b/]
 * **Portfolio / Credentials:** [Link to your certifications or website]
