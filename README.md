@@ -43,6 +43,54 @@ The curriculum focuses on modern lakehouse architectures using **Microsoft Fabri
 
 ---
 
+### 📁 Month 2: Python Ingestion Pipelines & API Extraction
+* **Goal:** Build modular, production-ready Python extraction scripts that pull data from external APIs, handle rate limiting, clean payloads, and stage them for lake ingestion.
+* **Key Topics:** `requests`, `pandas`/`polars`, JSON parsing, schema validation, error handling (`try/except`), and structured logging.
+* **Artifacts:**
+  * `ingest_api.py`: Python script extracting paginated records from a REST/OData endpoint.
+  * `data_validator.py`: Script enforcing schema types, null checks, and formatting rules.
+  * `pipeline_log.txt`: Sample output log verifying automated extraction and error tracking.
+
+---
+
+### 📁 Month 3: Microsoft Fabric & Medallion Architecture (PySpark)
+* **Goal:** Construct a lakehouse in Microsoft Fabric utilizing Apache Spark to process large-scale data across Medallion layers.
+* **Key Topics:** Microsoft Fabric OneLake, Lakehouse vs. Warehouse, PySpark DataFrame operations, Delta Lake formatting, and partition strategies.
+* **Artifacts:**
+  * `bronze_to_silver.ipynb`: PySpark notebook transforming raw bronze landing files into cleaned, deduplicated Delta tables.
+  * `silver_to_gold.ipynb`: Aggregation notebook building business-level datamarts with optimized Delta write patterns.
+  * `architecture_flow.png`: Visual diagram showing data progression through Bronze ➔ Silver ➔ Gold.
+
+---
+
+### 📁 Month 4: Dataverse & CRM Integration Architecture
+* **Goal:** Architect a direct integration pipeline from Microsoft Dataverse / Dynamics 365 into cloud lake storage using Azure Synapse Link.
+* **Key Topics:** CRM entity modeling (`Accounts`, `Contacts`, `Leads`, `Opportunities`), handling soft deletes (`statecode`/`statuscode`), polymorphic lookups, and Synapse Link continuous export.
+* **Artifacts:**
+  * `dataverse_schema_mapping.md`: Technical documentation mapping standard/custom CRM tables and relationship logic.
+  * `delta_merge_logic.sql`: SQL/PySpark script handling upserts and soft-deleted CRM records.
+  * `synapse_link_setup_guide.md`: Step-by-step configuration guide for streaming Dataverse tables to Delta format.
+
+---
+
+### 📁 Month 5: Enterprise Semantic Modeling & Direct Lake
+* **Goal:** Connect Power BI directly to the Fabric Lakehouse using Direct Lake mode, optimizing DAX measures and model performance for enterprise-scale reporting.
+* **Key Topics:** Direct Lake architecture, Composite Models, Tabular Editor best practices, DAX Studio query tuning, and incremental refresh rules.
+* **Artifacts:**
+  * `semantic_model_documentation.md`: Model layout, relationship types, and calculation groups.
+  * `performance_benchmark.png`: DAX Studio trace metrics comparing Import mode vs. Direct Lake execution speed.
+  * `sample_dashboard.pbip`: Power BI project file (or report screenshots) demonstrating real-time analytical reporting.
+
+---
+
+### 📁 Month 6: End-to-End Enterprise CRM Lakehouse Capstone
+* **Goal:** Deliver a unified, production-grade cloud data platform integrating all previous components into an automated data pipeline.
+* **Key Topics:** End-to-end pipeline orchestration (Fabric Data Factory), automated data quality alerting, end-to-end security/governance, and production documentation.
+* **Artifacts:**
+  * `system_architecture_diagram.png`: Comprehensive architectural blueprint from CRM source to executive dashboard.
+  * `deployment_runbook.md`: Detailed setup instructions for provisioning resources, scheduling pipelines, and managing credentials.
+  * `executive_dashboard_preview.png`: High-level business intelligence dashboard powered by the complete pipeline.
+
 ## 📬 Contact & Connect
 * **LinkedIn:** [https://www.linkedin.com/in/christian-jay-nemenzo-1539a221b/]
 * **Portfolio / Credentials:** [Link to your certifications or website]
